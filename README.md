@@ -28,7 +28,7 @@ Browse listings to see what materials are available and the details about them. 
 ### Others
 - **Wants** - Star listings that you find interesting, storing them in a dedicated section
 - **Settings** - Easily edit your profile data, such as your password
-- **Listing Edits** - Click on a listing you've posted, and edit it at will
+- **Editing Listings** - Click on a listing you've posted, and edit it at will
 - **Email** - Connect with sellers about their listings
 
 ## Repository
